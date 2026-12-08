@@ -59,7 +59,7 @@ go.addEventListener("click", () => {
   say("Look up!", "Someone is floating down...");
   rig.animate([{ translate: "0 -110vh" }, { translate: "0 -90px" }],
     { duration: 3200, easing: "ease-out", fill: "forwards" })
-    .finished.then(() => say("Special delivery", "Pop a balloon, Disha ji."));
+    .finished.then(() => say("Special delivery", "Tap the Balloon and pop it, Disha ji."));
 });
 
 function pop(balloon, line) {
